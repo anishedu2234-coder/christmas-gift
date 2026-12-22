@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #B83B36;
+  --primary-hover: #D34C43;
+  --secondary: #244B38;
+  --tertiary: #A9C9D1;
+  --neutral: #FAF2E3;
+  --accent: #D6A64A;
+}
+
+body {
+  margin: 0;
+  background-color: var(--neutral);
+  color: var(--secondary);
+  font-family: "Nunito Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+.font-expressive {
+  font-family: "Fraunces", Georgia, serif;
+}
